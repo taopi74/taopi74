@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Tarqul Alam Opi, AI engineer. I turn messy manual work into systems that run in production.">
+<img src="assets/hero.svg" width="100%" alt="Tarqul Alam Opi, AI engineer. LLM apps, RAG systems and automation that ships.">
 
 **[Portfolio](https://taopi74.github.io/)** · **[LinkedIn](https://linkedin.com/in/taopi74)** · **[LeetCode](https://leetcode.com/u/taopi74/)** · **[tarqulopi77@gmail.com](mailto:tarqulopi77@gmail.com)**
 
@@ -9,6 +9,7 @@ AI & Automation Engineer at **[Care Guide](https://careguidebd.com/)**. Open to 
 ### Projects
 
 - **[AI Interviewer](https://ai-interviewer-opi.onrender.com/)** — Voice interviews run by AI. Python, Django, Gemini
+- **[Smart Data Analyst](https://smartdataai-project.onrender.com/)** — Ask questions about data from files, websites, APIs or databases. Django
 - **[AI Web Testing Agent](https://webtestingai.streamlit.app/)** — LLM-driven website testing. Python, Streamlit
 - **[AlertSense](https://github.com/taopi74/AlertSense)** — Incident triage agent for SaaS and e-commerce teams. Python
 - **[LocuDoc](https://github.com/taopi74/LocuDoc)** — PDF, Excel and image tools that stay on your device. TypeScript, Expo
