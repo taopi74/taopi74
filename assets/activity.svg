@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="110 GitHub contributions in the last 12 months. Top languages: Python, C++, HTML, Java, Shell">
+<style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#eef5f1}.m{fill:#92a69e}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" x2="900"><stop offset=".15" stop-color="#f0a35e"/><stop offset=".62" stop-color="#5fe0ae"/></linearGradient>
+<clipPath id="c"><rect width="900" height="220" rx="14"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="900" height="220" fill="#0a1311"/>
+<text x="40" y="52" font-size="23" font-weight="700" class="" >Last 12 months</text>
+<text x="520" y="52" font-size="17" font-weight="400" class="m" text-anchor="end">110 contributions</text>
+<rect x="40.0" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<text x="40.0" y="196" font-size="14" font-weight="400" class="m" >Jan</text>
+<rect x="49.1" y="122.5" width="6.6" height="49.5" rx="1.5" fill="#5fe0ae"/>
+<rect x="58.1" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="67.2" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="76.2" y="128.1" width="6.6" height="43.9" rx="1.5" fill="#5fe0ae"/>
+<rect x="85.3" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="94.3" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="103.4" y="143.3" width="6.6" height="28.7" rx="1.5" fill="#5fe0ae"/>
+<rect x="112.5" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="121.5" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="130.6" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="139.6" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="148.7" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="157.7" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<text x="157.7" y="196" font-size="14" font-weight="400" class="m" >Apr</text>
+<rect x="166.8" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="175.8" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="184.9" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="194.0" y="134.7" width="6.6" height="37.3" rx="1.5" fill="#5fe0ae"/>
+<rect x="203.0" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="212.1" y="109.1" width="6.6" height="62.9" rx="1.5" fill="#5fe0ae"/>
+<rect x="221.1" y="143.3" width="6.6" height="28.7" rx="1.5" fill="#5fe0ae"/>
+<rect x="230.2" y="143.3" width="6.6" height="28.7" rx="1.5" fill="#5fe0ae"/>
+<rect x="239.2" y="95.2" width="6.6" height="76.8" rx="1.5" fill="#5fe0ae"/>
+<rect x="248.3" y="143.3" width="6.6" height="28.7" rx="1.5" fill="#5fe0ae"/>
+<rect x="257.4" y="134.7" width="6.6" height="37.3" rx="1.5" fill="#5fe0ae"/>
+<rect x="266.4" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="275.5" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<text x="275.5" y="196" font-size="14" font-weight="400" class="m" >Jul</text>
+<rect x="284.5" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="293.6" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="302.6" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="311.7" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="320.8" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="329.8" y="128.1" width="6.6" height="43.9" rx="1.5" fill="#5fe0ae"/>
+<rect x="338.9" y="122.5" width="6.6" height="49.5" rx="1.5" fill="#5fe0ae"/>
+<rect x="347.9" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="357.0" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="366.0" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="375.1" y="143.3" width="6.6" height="28.7" rx="1.5" fill="#5fe0ae"/>
+<rect x="384.2" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="393.2" y="76.0" width="6.6" height="96.0" rx="1.5" fill="#5fe0ae"/>
+<text x="393.2" y="196" font-size="14" font-weight="400" class="m" >Oct</text>
+<rect x="402.3" y="76.0" width="6.6" height="96.0" rx="1.5" fill="#5fe0ae"/>
+<rect x="411.3" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="420.4" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="429.4" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="438.5" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="447.5" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="456.6" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="465.7" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="474.7" y="95.2" width="6.6" height="76.8" rx="1.5" fill="#5fe0ae"/>
+<rect x="483.8" y="122.5" width="6.6" height="49.5" rx="1.5" fill="#5fe0ae"/>
+<rect x="492.8" y="134.7" width="6.6" height="37.3" rx="1.5" fill="#5fe0ae"/>
+<rect x="501.9" y="169.0" width="6.6" height="3.0" rx="1.5" fill="#1d2e29"/>
+<rect x="510.9" y="81.0" width="6.6" height="91.0" rx="1.5" fill="#5fe0ae"/>
+<text x="580" y="52" font-size="23" font-weight="700" class="" >Public repos by language</text>
+<text x="580" y="86" font-size="16" font-weight="400" class="" >Python</text>
+<rect x="710" y="75" width="120.0" height="11" rx="2" fill="#f0a35e"/>
+<text x="860" y="86" font-size="16" font-weight="400" class="m" text-anchor="end">7</text>
+<text x="580" y="113" font-size="16" font-weight="400" class="" >C++</text>
+<rect x="710" y="102" width="85.7" height="11" rx="2" fill="#f0a35e"/>
+<text x="860" y="113" font-size="16" font-weight="400" class="m" text-anchor="end">5</text>
+<text x="580" y="140" font-size="16" font-weight="400" class="" >HTML</text>
+<rect x="710" y="129" width="68.6" height="11" rx="2" fill="#f0a35e"/>
+<text x="860" y="140" font-size="16" font-weight="400" class="m" text-anchor="end">4</text>
+<text x="580" y="167" font-size="16" font-weight="400" class="" >Java</text>
+<rect x="710" y="156" width="51.4" height="11" rx="2" fill="#f0a35e"/>
+<text x="860" y="167" font-size="16" font-weight="400" class="m" text-anchor="end">3</text>
+<text x="580" y="194" font-size="16" font-weight="400" class="" >Shell</text>
+<rect x="710" y="183" width="34.3" height="11" rx="2" fill="#f0a35e"/>
+<text x="860" y="194" font-size="16" font-weight="400" class="m" text-anchor="end">2</text></g></svg>

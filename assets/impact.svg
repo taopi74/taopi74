@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 248" width="900" height="248" role="img" aria-label="Compliance verification went from 7-8 people over 3-4 days to one person in under 40 minutes. Payroll cross-check went from 4-5 hours to under 1.33 seconds at 99.98% accuracy.">
+<style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#eef5f1}.m{fill:#92a69e}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" x2="900"><stop offset=".15" stop-color="#f0a35e"/><stop offset=".62" stop-color="#5fe0ae"/></linearGradient>
+<clipPath id="c"><rect width="900" height="248" rx="14"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="900" height="248" fill="#0a1311"/>
+<text x="40" y="52" font-size="23" font-weight="700" class="" >Compliance verification</text>
+<text x="40" y="92" font-size="17" font-weight="400" class="m" >7–8 people, 3–4 days a week</text>
+<rect x="40" y="104" width="390" height="16" rx="3" fill="#f0a35e"/>
+<text x="40" y="160" font-size="17" font-weight="600" class="" style="fill:#5fe0ae">1 person, under 40 minutes</text>
+<rect x="40" y="172" width="10.8" height="16" rx="1" fill="#5fe0ae"/>
+<text x="470" y="52" font-size="23" font-weight="700" class="" >Payroll cross-check</text>
+<text x="470" y="92" font-size="17" font-weight="400" class="m" >2–3 people, 4–5 hours a week</text>
+<rect x="470" y="104" width="390" height="16" rx="3" fill="#f0a35e"/>
+<text x="470" y="160" font-size="17" font-weight="600" class="" style="fill:#5fe0ae">Under 1.33 seconds, 99.98% accurate</text>
+<rect x="470" y="172" width="1.5" height="16" rx="1" fill="#5fe0ae"/>
+<text x="40" y="224" font-size="14" font-weight="400" class="m" >Time before and after automation. Bars are to scale, counting 8-hour days.</text></g></svg>
